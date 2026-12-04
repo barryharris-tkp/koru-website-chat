@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "organization": "Koru AI LLC",
+  "intended_audience": "Public website visitors",
+  "language": "en-US",
+  "reviewed_on": "2026-12-01",
+  "answer_guidance": [
+    "Answer from the relevant entries and link to their public sources. Use short, plain language.",
+    "Use the current four published service names. For broader ERP or business inquiries, offer a conversation to confirm fit.",
+    "For individual aid cases, refer visitors to their institution’s financial aid office. Never request student records, credentials, Social Security numbers, financial details, or other sensitive information.",
+    "Offer the current booking page or public mailbox for project-specific quotes, timelines, availability, procurement, control details, and out-of-scope questions. Do not claim a booking, email, or escalation has taken place.",
+    "Use the engagement data controls only when discussing Koru consulting engagements. Do not infer chatbot retention, training, logging, or deletion behavior from them or from the current website privacy page.",
+    "State uncertainty when the source lacks an answer. Avoid unpublished terms, vendor relationship claims, guaranteed results, and individualized legal or regulatory advice."
+  ],
+  "sources": {
+    "home": {
+      "title": "Koru AI home",
+      "url": "https://thekoruproject.com/"
+    },
+    "services": {
+      "title": "Koru AI services",
+      "url": "https://thekoruproject.com/services/"
+    },
+    "aid": {
+      "title": "Aid System Review and Fixes",
+      "url": "https://thekoruproject.com/services/financial-aid/"
+    },
+    "snapshot": {
+      "title": "Aid Year Readiness Snapshot",
+      "url": "https://thekoruproject.com/aid-year-readiness-snapshot/"
+    },
+    "strategy": {
+      "title": "AI Strategic Planning",
+      "url": "https://thekoruproject.com/services/ai-strategic-planning/"
+    },
+    "training": {
+      "title": "Training for Financial Aid Staff",
+      "url": "https://thekoruproject.com/services/training/"
+    },
+    "sample": {
+      "title": "Sample financial aid workflow map",
+      "url": "https://thekoruproject.com/services/sample-workflow-map/"
+    },
+    "founder": {
+      "title": "About Barry Harris",
+      "url": "https://thekoruproject.com/#founder"
+    },
+    "contact": {
+      "title": "Contact Koru AI",
+      "url": "https://thekoruproject.com/#contact"
+    },
+    "booking": {
+      "title": "Google Calendar booking",
+      "url": "https://calendar.app.google/DuJygieCiDSZGhro6"
+    },
+    "privacy": {
+      "title": "Koru AI privacy policy",
+      "url": "https://thekoruproject.com/privacy/"
+    },
+    "terms": {
+      "title": "Koru AI terms of use",
+      "url": "https://thekoruproject.com/terms/"
+    },
+    "accessibility": {
+      "title": "Koru AI accessibility statement",
+      "url": "https://thekoruproject.com/accessibility/"
+    },
+    "agents": {
+      "title": "Why Koru runs on agents",
+      "url": "https://thekoruproject.com/blog/why-koru-runs-on-agents/"
+    }
+  },
+  "entries": [
+    {
+      "id": "about-koru",
+      "question": "What is Koru AI?",
+      "query_examples": [
+        "Who are you?",
+        "What does Koru do?",
+        "Are you a financial aid consulting firm?"
+      ],
+      "answer": "Koru AI LLC helps financial aid offices review, fix and document how their student systems are configured. It also helps teams decide where AI can support their work and trains financial aid staff. Barry Harris leads the work and reviews AI-assisted findings. The client’s team approves each system change.",
+      "source_ids": [
+        "home",
+        "services"
+      ]
+    },
+    {
+      "id": "service-menu",
+      "question": "What services does Koru offer?",
+      "query_examples": [
+        "What can you help us with?",
+        "List your consulting services"
+      ],
+      "answer": "Koru lists four services for financial aid offices: Aid Year Readiness Snapshot, Aid System Review and Fixes, AI Strategic Planning, and Training for Financial Aid Staff. The Snapshot is a starting point when you want to know which configuration risks to address first.",
+      "source_ids": [
+        "services",
+        "snapshot"
+      ]
+    },
+    {
+      "id": "fit",
+      "question": "Who does Koru work with?",
+      "query_examples": [
+        "Do you work with my college?",
+        "Can you help our IT team?",
+        "Do you work outside financial aid?"
+      ],
+      "answer": "Koru’s published services focus on financial aid directors, aid systems and IT staff, and their institutional leaders. The homepage also describes work with colleges and businesses that run ERP or student systems. For a project outside the published financial aid services, contact Koru to confirm fit.",
+      "source_ids": [
+        "services",
+        "home",
+        "contact"
+      ]
+    },
+    {
+      "id": "snapshot",
+      "question": "What is the Aid Year Readiness Snapshot?",
+      "query_examples": [
+        "Aid Readiness Review",
+        "Aid Readiness Snapshot",
+        "How do we prepare for 2027–28 packaging?",
+        "Where should our aid office start?"
+      ],
+      "answer": "The Aid Year Readiness Snapshot is a focused review of how an aid system is set up. Koru compares the configuration with the institution’s written policy and applicable federal guidance, talks with staff, and identifies what to fix first. The team receives prioritized findings with evidence, a walkthrough, and a plan it can carry out with Koru or on its own. The published offer can be delivered remotely or on campus.",
+      "source_ids": [
+        "snapshot",
+        "aid"
+      ]
+    },
+    {
+      "id": "snapshot-coverage",
+      "question": "Which areas does the Snapshot cover?",
+      "query_examples": [
+        "What are the seven aid areas?",
+        "Can you look at SAP or R2T4?",
+        "Do you check ISIR suspense or packaging?"
+      ],
+      "answer": "The seven areas are ISIR load and suspense, verification, cost of attendance, packaging, Satisfactory Academic Progress (SAP), disbursement, and Return of Title IV funds (R2T4). Examples include match rules, document tracking, budget settings, award logic, SAP statuses, disbursement holds, and withdrawal handoffs.",
+      "source_ids": [
+        "snapshot"
+      ]
+    },
+    {
+      "id": "snapshot-data",
+      "question": "What access or data does the Snapshot require?",
+      "query_examples": [
+        "Do you need student records?",
+        "Will you need access to our system?"
+      ],
+      "answer": "Koru agrees on scope, staff contacts, and required access before the Snapshot starts. The Snapshot does not require student records. Koru states that AI has no access to them and uses masking as a backstop for incidental personal information. The client approves any proposed AI tools in writing first.",
+      "source_ids": [
+        "snapshot",
+        "services"
+      ]
+    },
+    {
+      "id": "review",
+      "question": "What is the Full Aid System Review?",
+      "query_examples": [
+        "How is a Full Review different from a Snapshot?",
+        "Can you review our whole financial aid system?"
+      ],
+      "answer": "The Snapshot identifies what to address first. The Full Aid System Review covers all seven aid areas in depth and includes a ranked list of gaps with evidence, a test checklist for the institution, and a plan the team can execute.",
+      "source_ids": [
+        "aid",
+        "snapshot"
+      ]
+    },
+    {
+      "id": "fix-build",
+      "question": "Can Koru make configuration changes or help with an upgrade?",
+      "query_examples": [
+        "Can you fix it for us?",
+        "Can you run a pilot?",
+        "Can you document our process?",
+        "Can you help with system upgrades?"
+      ],
+      "answer": "Koru can help with configuration changes, process documentation, upgrade support planned around the aid year, or an AI pilot on one workflow. Scope is agreed in writing before work starts. The institution approves every system change, and Koru can test changes with its team.",
+      "source_ids": [
+        "aid"
+      ]
+    },
+    {
+      "id": "platforms",
+      "question": "Which student systems does Koru work with?",
+      "query_examples": [
+        "Do you work with PeopleSoft?",
+        "Can you help with Banner?",
+        "Can you work with Oracle Student Financial Planning?"
+      ],
+      "answer": "Koru lists PeopleSoft Campus Solutions, Oracle Student Financial Planning, Banner, and in-house systems as examples. Koru is independent and vendor-neutral. Share the platform and the workflow you want to address to confirm fit.",
+      "source_ids": [
+        "aid",
+        "home",
+        "terms"
+      ]
+    },
+    {
+      "id": "planning",
+      "question": "What do we get from AI Strategic Planning?",
+      "query_examples": [
+        "Can you create an AI roadmap?",
+        "Where should our aid office use AI?",
+        "Can you help us pick a first AI pilot?"
+      ],
+      "answer": "Koru sets data, access, and approval rules first, maps how the aid office works, and ranks opportunities by value, risk, and effort. Deliverables include process maps, a governance plan, ranked opportunities, and a roadmap that starts with a workflow the team can test safely. Implementation can be discussed after the plan.",
+      "source_ids": [
+        "strategy"
+      ]
+    },
+    {
+      "id": "training",
+      "question": "What does financial aid staff training cover?",
+      "query_examples": [
+        "Can you train our aid team?",
+        "Do you train people on their own system?",
+        "Do staff keep the materials?"
+      ],
+      "answer": "Koru trains aid staff on their own system and policies. Training can cover how the system is configured, safe use of AI to draft, summarize and find information, and what to check when policy, guidance or the system changes. Topics and format are agreed in writing. Staff keep the training materials, which contain no student records.",
+      "source_ids": [
+        "training"
+      ]
+    },
+    {
+      "id": "process-mapping",
+      "question": "What does Koru mean by an ontology or a system map?",
+      "query_examples": [
+        "Do you document how the system is actually configured?",
+        "Can you build an assistant that knows our setup?"
+      ],
+      "answer": "Koru uses ontology to mean a map connecting written rules, the system settings that implement them, and commitments such as scholarships and aid offers. A person checks the connections, and the institution gets documentation it can keep. The map can also ground an internal assistant that answers questions about the institution’s setup under the agreed governance rules. That internal assistant is separate from this public website chatbot.",
+      "source_ids": [
+        "home",
+        "aid"
+      ]
+    },
+    {
+      "id": "governance",
+      "question": "Who reviews the work, and who approves changes?",
+      "query_examples": [
+        "Can agents change our system?",
+        "Is a human in the loop?",
+        "How do you govern AI?"
+      ],
+      "answer": "Koru sets access and approval rules before AI work begins. Access is limited by role and task, and activity is logged. Barry reviews AI-assisted findings before they reach the client. The institution’s team approves every system change before it happens.",
+      "source_ids": [
+        "services",
+        "aid",
+        "agents"
+      ]
+    },
+    {
+      "id": "student-decisions",
+      "question": "Can AI decide who gets aid or release funds?",
+      "query_examples": [
+        "Can the AI package a student’s award?",
+        "Can it make SAP or R2T4 decisions?",
+        "Can it approve a disbursement?"
+      ],
+      "answer": "Authorized institution staff retain eligibility, award, Satisfactory Academic Progress, Return of Title IV funds, and disbursement decisions. AI can support tasks such as summarizing approved material or flagging a configuration issue for staff to verify.",
+      "source_ids": [
+        "services",
+        "aid",
+        "sample"
+      ]
+    },
+    {
+      "id": "engagement-data",
+      "question": "How does Koru protect data during an engagement?",
+      "query_examples": [
+        "Do you train models on our data?",
+        "What about model retention?",
+        "Can we see what the AI accessed?"
+      ],
+      "answer": "Koru’s published approach uses an approved enterprise setup for engagement AI, configured for zero data retention and no training on client data. AI has no access to student records, and masking is a backstop for incidental personal information. Koru also describes role-based access, activity logging, and client approval. Confirm the exact implementation and contractual terms with Koru for your engagement.",
+      "source_ids": [
+        "home",
+        "services",
+        "snapshot"
+      ]
+    },
+    {
+      "id": "compliance",
+      "question": "Does Koru certify compliance or give legal advice?",
+      "query_examples": [
+        "Can you certify FERPA or Title IV compliance?",
+        "Is this an audit?",
+        "Are the findings a compliance guarantee?"
+      ],
+      "answer": "Koru provides implementation guidance. It does not provide legal advice, issue an audit opinion, certify compliance, or guarantee compliance. The institution retains responsibility for compliance decisions. For institution-specific questions, consult the relevant institutional office, counsel, or official guidance.",
+      "source_ids": [
+        "aid",
+        "snapshot",
+        "terms"
+      ]
+    },
+    {
+      "id": "student-question",
+      "question": "Can Koru help me with my FAFSA or check my award?",
+      "query_examples": [
+        "Where is my financial aid refund?",
+        "Am I eligible for aid?",
+        "Can I send you my student ID?",
+        "Help with my SAP appeal"
+      ],
+      "answer": "For a question about your own application, award, refund, or appeal, contact your college’s financial aid office. This chatbot explains Koru’s consulting services. Please keep student records, student IDs, Social Security numbers, and financial details out of this chat.",
+      "source_ids": [
+        "services",
+        "privacy"
+      ]
+    },
+    {
+      "id": "example",
+      "question": "Can I see an example deliverable?",
+      "query_examples": [
+        "Do you have a case study?",
+        "Can I see a sample workflow map?",
+        "Has this pilot achieved savings?"
+      ],
+      "answer": "Koru publishes an illustrative PeopleSoft Campus Solutions workflow map from ISIR loading through disbursement and reconciliation. It includes decision owners, exceptions, three candidate AI uses, control checks, and a proposed pilot. The institution and records are hypothetical. The proposed metrics are examples, with no measured client results claimed.",
+      "source_ids": [
+        "sample",
+        "terms"
+      ]
+    },
+    {
+      "id": "founder",
+      "question": "Who is Barry Harris?",
+      "query_examples": [
+        "What experience does the founder have?",
+        "Who would I talk to?"
+      ],
+      "answer": "Barry Harris founded Koru AI LLC. His public background includes financial aid systems analysis at Vanderbilt University, PeopleSoft Campus Solutions consulting, work with Oracle Student Financial Aid, and ERP support for the City of Gallatin. He earned a B.S. in Computer Science from Austin Peay State University and attended Volunteer State Community College.",
+      "source_ids": [
+        "founder"
+      ]
+    },
+    {
+      "id": "pricing",
+      "question": "How much does a project cost and how long does it take?",
+      "query_examples": [
+        "Do you publish prices?",
+        "Is the Snapshot a fixed price?",
+        "What is your hourly rate?",
+        "How many weeks does this take?"
+      ],
+      "answer": "Koru describes its published consulting offer as fixed-price work scoped to the agreed outcome. Public pages do not list fee amounts or commit to a project timeline. Tell Koru which system and workflow you want to address so Barry can discuss scope, timing, and a quote.",
+      "source_ids": [
+        "home",
+        "aid",
+        "contact"
+      ]
+    },
+    {
+      "id": "booking",
+      "question": "How do I contact Koru or book a call?",
+      "query_examples": [
+        "What is your email?",
+        "Can I talk to Barry?",
+        "Where is the booking link?"
+      ],
+      "answer": "Book an introductory Google Meet with Barry Harris through the Google Calendar link, or email hello@thekoruproject.com. Bring one process or problem you want to discuss. Check the booking page for current availability, time zone, and appointment details.",
+      "source_ids": [
+        "contact",
+        "booking"
+      ]
+    },
+    {
+      "id": "vendor-neutral",
+      "question": "Are you a vendor partner or reseller?",
+      "query_examples": [
+        "Are you endorsed by Oracle?",
+        "Do you sell AI subscriptions?",
+        "Are you an official partner?"
+      ],
+      "answer": "Koru is independent and vendor-neutral. Product names indicate systems or tools it works with. Koru’s public terms say it is not affiliated with, sponsored by, or endorsed by the vendors listed, and does not resell their products.",
+      "source_ids": [
+        "terms",
+        "home"
+      ]
+    },
+    {
+      "id": "website-privacy",
+      "question": "Where can I find privacy information or make a privacy request?",
+      "query_examples": [
+        "How do I request deletion?",
+        "Does Google handle bookings?",
+        "What happens to my chat data?"
+      ],
+      "answer": "The website privacy page describes the existing website, email, and Google Calendar booking. It directs privacy requests to hello@thekoruproject.com and says Google’s privacy policy applies to the booking page. For questions about chatbot storage, retention, deletion, or model training, contact that mailbox. Keep sensitive information out of chat and introductory email.",
+      "source_ids": [
+        "privacy"
+      ]
+    },
+    {
+      "id": "accessibility",
+      "question": "How do I report an accessibility issue?",
+      "query_examples": [
+        "Can I get this information another way?",
+        "The site or booking page is inaccessible"
+      ],
+      "answer": "Email hello@thekoruproject.com with the page and the difficulty you encountered or the format you need. Koru’s website aims for WCAG 2.1 Level AA and has not had an independent audit. Google operates the booking page.",
+      "source_ids": [
+        "accessibility"
+      ]
+    },
+    {
+      "id": "working-agreement",
+      "question": "Does booking a call make us a client?",
+      "query_examples": [
+        "When does a project officially start?",
+        "How do we engage Koru?"
+      ],
+      "answer": "An introductory email or booking starts a conversation. Koru provides services under a written agreement signed by both parties. The agreement sets scope and commitments.",
+      "source_ids": [
+        "terms",
+        "contact"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+name = "koru-website-chat"
+main = "index.mjs"
+compatibility_date = "2026-12-01"
+workers_dev = false
+routes = [{ pattern = "chat.example.com", custom_domain = true }]
+
+[vars]
+WEBSITE_ORIGINS = "https://example.com,https://www.example.com"
+GOOGLE_CALENDAR_ID = "primary"
+GOOGLE_SENDER = "you@example.com"
+LEAD_EMAIL = "hello@example.com"
+BOOKING_TIME_ZONE = "America/Chicago"
+# ISO weekdays (Monday 1). Set explicit windows before enabling booking.
+BOOKING_WINDOWS = "{}"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "koru-chat"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[triggers]
+crons = ["23 5 * * *"]

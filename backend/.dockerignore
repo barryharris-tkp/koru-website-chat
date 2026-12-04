@@ -1,0 +1,8 @@
+*
+!index.mjs
+!speech.mjs
+!summary.mjs
+!knowledge.json
+!server.mjs
+!migrations
+!migrations/*.sql

@@ -1,0 +1,18 @@
+services:
+  tunnel:
+    image: cloudflare/cloudflared:2026.11.0
+    user: "${KORU_UID:-1000}:${KORU_GID:-1000}"
+    init: true
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    depends_on:
+      chat:
+        condition: service_healthy
+    command: ["tunnel", "--no-autoupdate", "--config", "/run/koru-tunnel/config.yml", "run"]
+    volumes:
+      - "./tunnel/config.yml:/run/koru-tunnel/config.yml:ro"
+      - "./tunnel/credentials.json:/run/koru-tunnel/credentials.json:ro"

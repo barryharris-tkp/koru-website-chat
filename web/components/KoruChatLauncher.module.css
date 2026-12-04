@@ -1,0 +1,5 @@
+/* The launcher's own styles. They are kept apart from KoruChat.module.css so
+   a page carries only these few lines until the chat is opened. */
+.launcher { position: fixed; right: 1rem; bottom: 1rem; z-index: 100; margin: 0; padding: .7rem 1.1rem; color: #fff; background: #0f5b43; border: 1px solid #c2e3d2; border-radius: 24px; font: inherit; box-shadow: 0 4px 20px #16382555; cursor: pointer; }
+.launcher:focus-visible { outline: 3px solid #336fbb; outline-offset: 2px; }
+p.launcher { cursor: default; }

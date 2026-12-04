@@ -1,0 +1,31 @@
+services:
+  chat:
+    build: .
+    user: "${KORU_UID:-1000}:${KORU_GID:-1000}"
+    init: true
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    environment:
+      WEBSITE_ORIGINS: "${WEBSITE_ORIGINS:?set WEBSITE_ORIGINS in .env}"
+      GOOGLE_SENDER: "${GOOGLE_SENDER:?set GOOGLE_SENDER in .env}"
+      LEAD_EMAIL: "${LEAD_EMAIL:?set LEAD_EMAIL in .env}"
+      GOOGLE_CALENDAR_ID: "${GOOGLE_CALENDAR_ID:-primary}"
+      BOOKING_WINDOWS: "${BOOKING_WINDOWS:-}"
+      BOOKING_TIME_ZONE: "${BOOKING_TIME_ZONE:-America/Chicago}"
+      BOOKING_NOTICE_HOURS: "${BOOKING_NOTICE_HOURS:-12}"
+      BOOKING_HORIZON_DAYS: "${BOOKING_HORIZON_DAYS:-14}"
+      GOOGLE_CONFLICT_CALENDARS: "${GOOGLE_CONFLICT_CALENDARS:-}"
+    ports:
+      - "127.0.0.1:3194:8080"
+    volumes:
+      - "./data:/data"
+      - "./secrets/runtime.json:/run/koru-secrets/runtime.json:ro"
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8080/health').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

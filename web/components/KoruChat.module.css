@@ -1,0 +1,45 @@
+.page { padding: 7rem 1rem 3rem; background: #e8eee9; color: #152d23; min-height: 95vh; display: grid; place-items: start center; }
+.chat { width: min(100%, 760px); background: #fff; color: #152d23; border: 1px solid #c5d1c8; border-radius: 18px; overflow: hidden; box-shadow: 0 20px 55px #10352222; }
+.header { background: #073b2b; color: #fff; padding: 1rem 1.25rem; display: flex; gap: .75rem; justify-content: space-between; align-items: center; }
+.header h1 { font-size: 1.4rem; margin: 0; }
+.header p { margin: .25rem 0 0; color: #dbece2; font-size: .82rem; }
+.thread { display: flex; flex-direction: column; padding: 1rem; gap: .8rem; height: min(68dvh, 700px); overflow: auto; overscroll-behavior: contain; }
+.reply, .visitor, .card { padding: .8rem 1rem; border-radius: 12px; background: #eef4ef; align-self: flex-start; max-width: 90%; }
+.visitor { background: #173f31; color: #fff; align-self: flex-end; }
+.reply p, .visitor p, .card p { margin: .4rem 0; line-height: 1.5; }
+.card { background: #fff; border: 1px solid #c5d1c8; width: 100%; max-width: 100%; }
+.card h2 { margin: 0 0 .35rem; font-size: 1.1rem; }
+.card iframe { display: block; border: 1px solid #dce5dd; border-radius: 8px; width: 100%; height: 570px; margin: .65rem 0; background: white; }
+.card a { color: #0f5b43; text-decoration: underline; }
+.actions { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .65rem; }
+.chat button { min-height: 42px; padding: .35rem .7rem; border-radius: 8px; background: #fff; border: 1px solid #aebfb3; color: #173f31; cursor: pointer; font: inherit; }
+.chat button.primary { background: #0f5b43; border-color: #0f5b43; color: #fff; }
+.chat button:disabled { opacity: .55; cursor: default; }
+.chat :focus-visible { outline: 3px solid #336fbb; outline-offset: 2px; }
+.form { display: grid; gap: .55rem; margin-top: .6rem; }
+.form label { display: grid; gap: .2rem; font-weight: 600; }
+.form button { justify-self: start; }
+.chat input, .chat textarea { background: #fff; width: 100%; min-height: 42px; padding: .45rem .6rem; color: #152d23; border: 1px solid #aebfb3; border-radius: 7px; font: inherit; }
+.card dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: .35rem .7rem; }
+.card dd { margin: 0; overflow-wrap: anywhere; }
+.card dt { font-weight: 600; }
+.note { white-space: pre-wrap; overflow-wrap: anywhere; }
+.composer { display: flex; gap: .55rem; padding: .8rem 1rem; border-top: 1px solid #dce5dd; }
+@media (max-width: 540px) { .page { padding: 5rem .6rem 1.5rem; } .thread { height: 64dvh; padding: .65rem; } .card iframe { height: 510px; } }
+.live { position: fixed; right: 1rem; bottom: 4.6rem; z-index: 100; width: min(calc(100vw - 2rem), 580px); }
+.live .thread { height: min(51dvh, 520px); }
+.live .header > div { margin-right: auto; }
+.sources { padding-left: 1.2rem; }
+.chat :is(a, .notice a) { text-decoration: underline; }
+.notice { font-size: .8rem; margin: .45rem 1rem; line-height: 1.35; }
+.form select { min-height: 42px; padding: .45rem; color: #152d23; background: white; border: 1px solid #aebfb3; border-radius: 7px; font: inherit; }
+@media (max-width: 540px) { .live { right: .5rem; width: calc(100vw - 1rem); } .live .header h1 { font-size: 1.1rem; } .live .composer { padding: .5rem; } }
+
+.card .summaryFrame { height: min(55dvh, 530px); min-height: 270px; }
+
+.reply audio { display: block; width: min(100%, 22rem); margin-top: .55rem; }
+
+.audioStatus { margin-inline-start: .5rem; font-size: .875rem; }
+
+.voiceLevel { align-items: center; display: flex; gap: .45rem; margin: .45rem 1rem; font-size: .875rem; }
+.voiceLevel select { min-height: 32px; padding: .2rem .45rem; border: 1px solid #aebfb3; border-radius: 7px; font: inherit; color: #152d23; background: #fff; }
