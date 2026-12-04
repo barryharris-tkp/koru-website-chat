@@ -155,3 +155,7 @@ This is one live setup, shared as it is. To use it for another site, change:
 - `web/` is not a standalone app. It is the set of files to copy into a Next.js site.
 - The test covers the backend with mocked services. Nothing tests the chat in a browser.
 - Run the test from `backend/` with `node --test index.test.mjs` (Node with the built-in SQLite module).
+
+## License
+
+MIT. See `LICENSE`. The code is free to use and change. The Koru name, logo and the wording in `backend/knowledge.json` are Koru's own: replace them with yours.
